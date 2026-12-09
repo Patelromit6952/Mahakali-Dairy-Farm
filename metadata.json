@@ -1,0 +1,6 @@
+{
+  "name": "Gokul Dairy Farm",
+  "description": "Cinematic 3D Indian heritage dairy farm storytelling experience and Pure Desi Ghee 1 Litre WhatsApp shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
